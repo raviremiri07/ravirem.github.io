@@ -1,0 +1,42 @@
+body {
+    background-color:rgb(0, 0, 0);
+    font-family: 'Courier New', monospace;
+    background-image: url('../Images/Contact.png');
+    color: rgb(0, 184, 217);
+}
+
+div {
+    background-color: rgba(103, 27, 133, 0.75);
+    padding: 2px 10px 10px;
+    width: 900px;
+    position: fixed;
+    left: 200px;
+    min-width: 500px;
+    float: right;
+}
+
+
+.nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 175px;
+  background-color: rgba(103, 27, 133, 0.75);
+  float:left;
+  word-wrap:normal ;
+  position: fixed;
+  min-width: 150px;
+}
+
+.nav li a {
+  display: block;
+  color: rgba(0, 184, 217,1);
+  padding: 8px 16px;
+  text-decoration: none;
+  text-align: center
+}
+
+.nav li a:hover {
+  background-color: rgb(127, 27, 167);
+  color: rgba(0, 184, 217,0.85);
+}
